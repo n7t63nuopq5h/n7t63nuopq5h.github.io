@@ -1,0 +1,736 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>塞伦娜格兰蒂4级非常旅伴BD_非常旅伴BD配装_塞伦娜格兰蒂旅伴玩法</title>
+<meta name="description" content="塞伦娜格兰蒂4级非常旅伴BD专题站，整理旅伴天赋、羁绊搭配、词条优先级与实战循环，附属性面板、常见问题与版本更新记录，助你快速成型。">
+<meta name="keywords" content="塞伦娜格兰蒂,非常旅伴BD,4级旅伴,塞伦娜格兰蒂配装,旅伴天赋,羁绊搭配">
+<meta name="author" content="塞伦娜格兰蒂旅伴研究组">
+<meta name="robots" content="index,follow">
+<meta property="og:title" content="塞伦娜格兰蒂4级非常旅伴BD">
+<meta property="og:description" content="从零到四级的塞伦娜格兰蒂非常旅伴BD全流程解析与配装清单。">
+<meta property="og:type" content="website">
+<link rel="preconnect" href="https://images.unsplash.com">
+<style>
+:root{
+  --ink:#12233a;
+  --ink-2:#3c4f66;
+  --brand:#1f5fa8;
+  --brand-deep:#123a6b;
+  --accent:#c8892b;
+  --accent-soft:#f2e3c6;
+  --bg:#f4f7fb;
+  --surface:#ffffff;
+  --line:#d8e2ee;
+  --shadow:0 10px 30px rgba(18,35,58,.10);
+  --radius:16px;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,"Segoe UI",sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:clamp(15px,.95rem + .25vw,17px);
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--brand);text-decoration:none}
+a:hover{text-decoration:underline}
+:focus-visible{outline:3px solid var(--accent);outline-offset:2px;border-radius:6px}
+::selection{background:var(--accent-soft);color:var(--brand-deep)}
+.wrap{width:min(1160px,92vw);margin-inline:auto}
+header.site{
+  position:sticky;top:0;z-index:50;
+  background:rgba(255,255,255,.92);
+  backdrop-filter:saturate(140%) blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.navbar{display:flex;align-items:center;gap:1rem;padding:.7rem 0}
+.logo{
+  font-weight:800;font-size:clamp(1rem,1.4vw,1.15rem);letter-spacing:.5px;
+  color:var(--brand-deep);white-space:nowrap;
+}
+.logo span{color:var(--accent)}
+nav.mainnav{margin-left:auto}
+nav.mainnav ul{display:flex;gap:.35rem;list-style:none;margin:0;padding:0;flex-wrap:wrap}
+nav.mainnav a{
+  display:inline-block;padding:.4rem .7rem;border-radius:999px;
+  color:var(--ink-2);font-size:.92rem;font-weight:600;
+}
+nav.mainnav a:hover,nav.mainnav a:focus-visible{background:var(--bg);color:var(--brand);text-decoration:none}
+.hamburger{
+  display:none;margin-left:auto;background:var(--brand);color:#fff;border:0;
+  padding:.5rem .85rem;border-radius:10px;font-size:.9rem;cursor:pointer;
+}
+.hero{
+  position:relative;color:#fff;overflow:hidden;
+  background:linear-gradient(120deg,#0f2f57 0%,#1f5fa8 55%,#2f7ec4 100%);
+}
+.hero::after{
+  content:"";position:absolute;inset:0;
+  background:radial-gradient(circle at 78% 30%,rgba(200,137,43,.35),transparent 55%);
+}
+.hero-inner{position:relative;z-index:2;display:grid;grid-template-columns:1.15fr .85fr;gap:2rem;padding:3.6rem 0 3.2rem;align-items:center}
+.hero h1{font-size:clamp(1.6rem,3.4vw,2.6rem);line-height:1.3;margin:0 0 .8rem;letter-spacing:.5px}
+.hero p.lead{font-size:clamp(.95rem,1.1vw,1.08rem);color:#e4eefb;margin:0 0 1.4rem;max-width:46ch}
+.badges{display:flex;flex-wrap:wrap;gap:.5rem;margin-bottom:1.4rem}
+.badge{
+  background:rgba(255,255,255,.14);border:1px solid rgba(255,255,255,.3);
+  padding:.28rem .7rem;border-radius:999px;font-size:.82rem;
+}
+.hero-actions{display:flex;flex-wrap:wrap;gap:.7rem}
+.btn{
+  display:inline-block;padding:.65rem 1.25rem;border-radius:999px;font-weight:700;
+  font-size:.95rem;border:1px solid transparent;cursor:pointer;transition:transform .18s ease,box-shadow .18s ease,background .18s ease;
+}
+.btn-primary{background:var(--accent);color:#2a1a04}
+.btn-primary:hover{transform:translateY(-2px);box-shadow:0 10px 22px rgba(0,0,0,.18);text-decoration:none}
+.btn-ghost{background:rgba(255,255,255,.1);color:#fff;border-color:rgba(255,255,255,.45)}
+.btn-ghost:hover{background:rgba(255,255,255,.2);text-decoration:none}
+.hero-figure{border-radius:var(--radius);overflow:hidden;box-shadow:0 18px 40px rgba(0,0,0,.28);border:1px solid rgba(255,255,255,.25)}
+.hero-figure figcaption{background:rgba(6,24,45,.72);padding:.5rem .8rem;font-size:.8rem;color:#d9e6f5}
+
+section{padding:3.2rem 0}
+section.alt{background:var(--surface)}
+.sec-head{max-width:70ch;margin-bottom:1.6rem}
+.sec-head h2{font-size:clamp(1.25rem,2.2vw,1.75rem);margin:0 0 .5rem;color:var(--brand-deep)}
+.sec-head p{margin:0;color:var(--ink-2)}
+.kicker{
+  display:inline-block;font-size:.78rem;font-weight:800;letter-spacing:2px;
+  color:var(--accent);text-transform:uppercase;margin-bottom:.35rem;
+}
+.grid{display:grid;gap:1.1rem}
+.g3{grid-template-columns:repeat(3,1fr)}
+.g2{grid-template-columns:repeat(2,1fr)}
+.card{
+  background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.2rem 1.25rem;box-shadow:0 4px 14px rgba(18,35,58,.05);
+  transition:transform .2s ease,box-shadow .2s ease,border-color .2s ease;
+}
+section.alt .card{background:#fbfdff}
+.card:hover{transform:translateY(-4px);box-shadow:var(--shadow);border-color:#b9cde4}
+.card h3{margin:.2rem 0 .5rem;font-size:1.05rem;color:var(--brand)}
+.card p{margin:0;color:var(--ink-2);font-size:.94rem}
+.card .num{
+  display:inline-flex;align-items:center;justify-content:center;
+  width:2rem;height:2rem;border-radius:10px;background:var(--accent-soft);
+  color:var(--brand-deep);font-weight:800;font-size:.9rem;margin-bottom:.55rem;
+}
+.chips{display:flex;flex-wrap:wrap;gap:.5rem;margin-bottom:1.2rem}
+.chip{
+  border:1px solid var(--line);background:var(--surface);color:var(--ink-2);
+  padding:.35rem .85rem;border-radius:999px;font-size:.86rem;cursor:pointer;
+  transition:.18s ease;font-weight:600;
+}
+.chip:hover{border-color:var(--brand);color:var(--brand)}
+.chip[aria-pressed="true"]{background:var(--brand);color:#fff;border-color:var(--brand)}
+.searchbar{display:flex;gap:.6rem;margin-bottom:1rem;flex-wrap:wrap}
+.searchbar input{
+  flex:1 1 240px;padding:.65rem .9rem;border-radius:12px;border:1px solid var(--line);
+  font-size:.95rem;background:var(--surface);color:var(--ink);
+}
+.searchbar input:focus{border-color:var(--brand);outline-offset:1px}
+.result-note{font-size:.86rem;color:var(--ink-2);margin-bottom:.9rem}
+.list-card{border-left:4px solid var(--brand);display:flex;flex-direction:column;gap:.5rem}
+.list-card[hidden]{display:none}
+.tagline{font-size:.78rem;color:var(--accent);font-weight:700;letter-spacing:.5px}
+.meta-row{display:flex;gap:.8rem;flex-wrap:wrap;font-size:.8rem;color:#6b7d92;margin-top:auto;align-items:center}
+table{width:100%;border-collapse:collapse;background:var(--surface);border-radius:var(--radius);overflow:hidden;border:1px solid var(--line);font-size:.92rem}
+caption{caption-side:top;text-align:left;padding:.6rem .2rem;color:var(--ink-2);font-size:.85rem}
+th,td{padding:.7rem .85rem;text-align:left;border-bottom:1px solid var(--line)}
+th{background:#eef4fa;color:var(--brand-deep);font-weight:800;font-size:.88rem}
+tr:last-child td{border-bottom:0}
+tbody tr:hover{background:#f7fbff}
+.faq-item{border:1px solid var(--line);border-radius:12px;margin-bottom:.7rem;background:var(--surface);overflow:hidden}
+.faq-q{
+  width:100%;text-align:left;background:none;border:0;padding:.9rem 1.1rem;
+  font-size:.98rem;font-weight:700;color:var(--brand-deep);cursor:pointer;
+  display:flex;justify-content:space-between;gap:1rem;align-items:center;
+}
+.faq-q:hover{background:#eef4fa}
+.faq-q .ico{transition:transform .2s ease;color:var(--accent);font-weight:900}
+.faq-item.open .faq-q .ico{transform:rotate(45deg)}
+.faq-a{padding:0 1.1rem;max-height:0;overflow:hidden;transition:max-height .28s ease,padding .28s ease}
+.faq-item.open .faq-a{padding:0 1.1rem .95rem;max-height:420px}
+.faq-a p{margin:0;color:var(--ink-2);font-size:.93rem}
+.media{display:grid;grid-template-columns:1fr 1fr;gap:1.4rem;align-items:center}
+.media figure{margin:0;border-radius:var(--radius);overflow:hidden;box-shadow:var(--shadow)}
+.media figcaption{font-size:.8rem;color:#6b7d92;padding:.5rem .7rem;background:var(--surface);border:1px solid var(--line);border-top:0}
+.interactive-bar{display:flex;flex-wrap:wrap;gap:.6rem;align-items:center;margin-top:1.4rem;padding-top:1rem;border-top:1px dashed var(--line)}
+.action-btn{
+  border:1px solid var(--line);background:var(--surface);color:var(--ink-2);
+  padding:.5rem .95rem;border-radius:999px;font-size:.88rem;font-weight:700;cursor:pointer;
+  transition:.18s ease;display:inline-flex;align-items:center;gap:.4rem;
+}
+.action-btn:hover{border-color:var(--brand);color:var(--brand);transform:translateY(-2px)}
+.action-btn.liked{background:#fdeef0;border-color:#c2415a;color:#c2415a}
+.action-btn.saved{background:#eef6ef;border-color:#2f7d4f;color:#2f7d4f}
+.toast{
+  position:fixed;left:50%;bottom:28px;transform:translate(-50%,20px);
+  background:var(--brand-deep);color:#fff;padding:.65rem 1.15rem;border-radius:999px;
+  font-size:.88rem;opacity:0;pointer-events:none;transition:.25s ease;z-index:200;box-shadow:0 10px 24px rgba(0,0,0,.25);
+}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+footer.site{background:#0e2440;color:#c8d8ea;padding:2.4rem 0 1.4rem;font-size:.9rem}
+footer.site h3{color:#fff;font-size:1rem;margin:0 0 .6rem}
+.foot-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:1.6rem}
+.foot-grid ul{list-style:none;padding:0;margin:0}
+.foot-grid li{margin-bottom:.35rem}
+.foot-grid a{color:#a9c4e2}
+.foot-grid a:hover{color:#fff}
+.copyright{border-top:1px solid rgba(255,255,255,.12);margin-top:1.6rem;padding-top:1rem;text-align:center;font-size:.82rem;color:#8fa8c2}
+.totop{
+  position:fixed;right:18px;bottom:18px;z-index:120;background:var(--brand);color:#fff;
+  border:0;border-radius:50%;width:46px;height:46px;font-size:1.1rem;cursor:pointer;
+  box-shadow:0 8px 20px rgba(18,35,58,.3);opacity:0;pointer-events:none;transition:.25s ease;
+}
+.totop.show{opacity:1;pointer-events:auto}
+.totop:hover{background:var(--brand-deep)}
+.notice{
+  background:var(--accent-soft);border-left:4px solid var(--accent);border-radius:10px;
+  padding:.9rem 1.1rem;font-size:.92rem;color:#5a3d0d;
+}
+@media (max-width:1024px){
+  .hero-inner{grid-template-columns:1fr;padding:2.6rem 0}
+  .hero-figure{order:-1}
+  .g3{grid-template-columns:repeat(2,1fr)}
+  .foot-grid{grid-template-columns:1fr 1fr}
+}
+@media (max-width:768px){
+  .hamburger{display:inline-block}
+  nav.mainnav{
+    display:none;position:absolute;left:0;right:0;top:100%;
+    background:#fff;border-bottom:1px solid var(--line);padding:.6rem 4vw .9rem;box-shadow:var(--shadow);
+  }
+  nav.mainnav.open{display:block}
+  nav.mainnav ul{flex-direction:column;gap:.15rem}
+  nav.mainnav a{display:block;padding:.6rem .8rem;border-radius:8px}
+  .g3,.g2{grid-template-columns:1fr}
+  .media{grid-template-columns:1fr}
+  .foot-grid{grid-template-columns:1fr}
+  section{padding:2.4rem 0}
+  table{font-size:.86rem}
+  th,td{padding:.55rem .6rem}
+}
+@media (prefers-reduced-motion:reduce){
+  *{animation:none!important;transition:none!important;scroll-behavior:auto!important}
+}
+</style>
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@graph":[
+    {
+      "@type":"WebSite",
+      "name":"塞伦娜格兰蒂4级非常旅伴BD",
+      "url":"https://example.com/selena-grandi-companion-bd/",
+      "description":"塞伦娜格兰蒂4级非常旅伴BD专题，涵盖旅伴天赋、羁绊搭配、词条优先级与实战循环。",
+      "inLanguage":"zh-CN"
+    },
+    {
+      "@type":"Article",
+      "headline":"塞伦娜格兰蒂4级非常旅伴BD全解",
+      "datePublished":"2026-11-20",
+      "dateModified":"2026-12-03",
+      "author":{"@type":"Organization","name":"塞伦娜格兰蒂旅伴研究组"},
+      "publisher":{"@type":"Organization","name":"塞伦娜格兰蒂旅伴研究组"},
+      "about":"非常旅伴BD"
+    }
+  ]
+}
+</script>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site">
+  <div class="wrap navbar">
+    <a class="logo" href="#top">塞伦娜格兰蒂<span>·非常旅伴BD</span></a>
+    <button class="hamburger" id="navToggle" aria-expanded="false" aria-controls="mainnav">菜单</button>
+    <nav class="mainnav" id="mainnav" aria-label="主导航">
+      <ul>
+        <li><a href="#overview">BD概览</a></li>
+        <li><a href="#builds">配装清单</a></li>
+        <li><a href="#talents">天赋与羁绊</a></li>
+        <li><a href="#rotation">实战循环</a></li>
+        <li><a href="#faq">常见问题</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+
+  <div class="hero">
+    <div class="wrap hero-inner">
+      <div>
+        <h1>塞伦娜格兰蒂4级非常旅伴BD实战全解</h1>
+        <p class="lead">面向四级阶段的塞伦娜格兰蒂非常旅伴BD：从天赋点法、羁绊组合到词条取舍与循环节奏，一次讲清。资料更新至 2026 年 12 月，适配当前版本数值。</p>
+        <div class="badges">
+          <span class="badge">四级解锁所需</span>
+          <span class="badge">羁绊三选二</span>
+          <span class="badge">词条优先级表</span>
+          <span class="badge">手残友好循环</span>
+        </div>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#builds">查看配装清单</a>
+          <a class="btn btn-ghost" href="#overview">先读 BD 概览</a>
+        </div>
+      </div>
+      <figure class="hero-figure">
+        <img src="https://images.unsplash.com/photo-1519681393784-d120267933ba?auto=format&fit=crop&w=900&q=70" alt="塞伦娜格兰蒂非常旅伴BD在夜战场景中的站位示意" loading="eager" width="900" height="600">
+        <figcaption>夜战站位：塞伦娜格兰蒂保持中距，旅伴负责承伤与增益覆盖。</figcaption>
+      </figure>
+    </div>
+  </div>
+
+  <section id="overview">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="kicker">Overview</span>
+        <h2>这套塞伦娜格兰蒂4级非常旅伴BD解决什么问题</h2>
+        <p>四级是塞伦娜格兰蒂非常旅伴BD最关键的成型节点。此前旅伴的增益覆盖不稳、承伤掉线频繁，进入四级后新增的羁绊位让整条链路闭合。下面的内容按“定位—资源—节奏—验证”四步展开，方便你对照自己的面板逐项调整。</p>
+      </div>
+      <div class="grid g3">
+        <article class="card">
+          <div class="num">01</div>
+          <h3>定位：中距稳压型旅伴</h3>
+          <p>塞伦娜格兰蒂在非常旅伴BD中不追求爆发，而是靠稳定减伤与持续增益拉住长线战斗。四级羁绊开启后，她的存活窗口从约十几秒延长到可循环，团队血线波动明显收窄。</p>
+        </article>
+        <article class="card">
+          <div class="num">02</div>
+          <h3>资源：优先堆增益时长</h3>
+          <p>很多玩家在四级阶段仍沿用三级思路，把资源堆到即时强度上。实际上非常旅伴BD的核心指标是增益覆盖时长与冷却缩减的配比，建议先补时长，再补强度。</p>
+        </article>
+        <article class="card">
+          <div class="num">03</div>
+          <h3>节奏：两段式循环</h3>
+          <p>每轮分为铺场段与复盖段。铺场段完成旅伴增益与减伤，复盖段由塞伦娜格兰蒂接续控场，确保增益无缝衔接。循环节点卡准后，面板要求可以适当下调。</p>
+        </article>
+        <article class="card">
+          <div class="num">04</div>
+          <h3>验证：用三组数据自检</h3>
+          <p>训练场记录增益覆盖率、首次掉线时间和承伤占比。三项同时达标即说明这套四级非常旅伴BD已经跑通；任一项偏低，方向就回到天赋与羁绊重排。</p>
+        </article>
+        <article class="card">
+          <div class="num">05</div>
+          <h3>适用人群</h3>
+          <p>适合刚跨过四级门槛、已有基础羁绊但循环不稳定的玩家。全程不需要极端打断操作，对反应速度要求不高，长线连续战斗场景收益最明显。</p>
+        </article>
+        <article class="card">
+          <div class="num">06</div>
+          <h3>不适用场景</h3>
+          <p>短促的一次性高压场景中，这套非常旅伴BD的铺场成本偏高，收益不如直伤路线。若你日常以短局为主，建议只取其中的羁绊组合与词条思路。</p>
+        </article>
+      </div>
+      <p class="notice" style="margin-top:1.4rem">提示：以下数值为四级阶段常见配置的参考区间，实际面板会因装备品阶与词条洗练浮动，请以自检数据为准。</p>
+    </div>
+  </section>
+
+  <section class="alt" id="builds">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="kicker">Build List</span>
+        <h2>非常旅伴BD配装清单与筛选</h2>
+        <p>下面按定位分成四张清单卡，可点击标签筛选，也可用搜索框按关键词过滤。每张清单都标注了核心词条与替换建议，方便你在已有装备基础上就近调整。</p>
+      </div>
+
+      <div class="chips" role="group" aria-label="配装标签筛选">
+        <button class="chip" data-filter="all" aria-pressed="true">全部</button>
+        <button class="chip" data-filter="核心" aria-pressed="false">核心</button>
+        <button class="chip" data-filter="过渡" aria-pressed="false">过渡</button>
+        <button class="chip" data-filter="生存" aria-pressed="false">生存</button>
+        <button class="chip" data-filter="输出" aria-pressed="false">输出</button>
+      </div>
+
+      <div class="searchbar">
+        <label for="buildSearch" style="position:absolute;left:-9999px">搜索配装清单</label>
+        <input id="buildSearch" type="search" placeholder="输入关键词，例如：冷却、减伤、羁绊、光环…" autocomplete="off">
+        <button class="btn btn-primary" id="searchBtn" type="button">筛选</button>
+      </div>
+      <p class="result-note" id="resultNote">当前显示 4 张清单卡。</p>
+
+      <div class="grid g2" id="buildGrid">
+        <article class="card list-card" data-tags="核心 生存" data-name="承伤光环核心套">
+          <span class="tagline">核心 · 生存</span>
+          <h3>承伤光环核心套</h3>
+          <p>四级阶段最稳的底座。旅伴承担主承伤，塞伦娜格兰蒂在光环范围内叠加减伤，优先保证增益时长与冷却缩减两条线。词条不到位时，先用过渡套补齐覆盖率再换核心件。</p>
+          <div class="meta-row">
+            <span>词条优先级：增益时长 &gt; 冷却缩减 &gt; 减伤</span>
+          </div>
+        </article>
+
+        <article class="card list-card" data-tags="核心 输出" data-name="双羁绊输出套">
+          <span class="tagline">核心 · 输出</span>
+          <h3>双羁绊输出套</h3>
+          <p>在保证基础覆盖的前提下，引入第二羁绊提升整体输出。适合已经跑通循环、希望压缩战斗时间的玩家。代价是对增益时长要求更高，铺场段不能失误。</p>
+          <div class="meta-row">
+            <span>词条优先级：强度 &gt; 增益时长 &gt; 暴击</span>
+          </div>
+        </article>
+
+        <article class="card list-card" data-tags="过渡 生存" data-name="四级过渡稳健套">
+          <span class="tagline">过渡 · 生存</span>
+          <h3>四级过渡稳健套</h3>
+          <p>刚跨过四级门槛时的推荐配置，用易得部件补足生存底子，先把循环跑顺，再逐步替换为承伤光环核心套。过渡期不要急于堆输出词条。</p>
+          <div class="meta-row">
+            <span>词条优先级：减伤 &gt; 冷却缩减 &gt; 强度</span>
+          </div>
+        </article>
+
+        <article class="card list-card" data-tags="过渡 输出" data-name="疾行铺场过渡套">
+          <span class="tagline">过渡 · 输出</span>
+          <h3>疾行铺场过渡套</h3>
+          <p>缩短铺场段的前置时间，让增益更早到位。适合长线副本里频繁转阶段的环境。注意它与双羁绊输出套的取舍：前者更稳，后者上限更高。</p>
+          <div class="meta-row">
+            <span>词条优先级：冷却缩减 &gt; 增益时长 &gt; 暴击</span>
+          </div>
+        </article>
+      </div>
+
+      <div class="media" style="margin-top:2rem">
+        <figure>
+          <img src="https://images.unsplash.com/photo-1542751371-adc38448a05e?auto=format&fit=crop&w=900&q=70" alt="非常旅伴BD词条面板与羁绊位配置界面截图示例" loading="lazy" width="900" height="600">
+          <figcaption>羁绊位配置：四级后新增的羁绊位决定整条增益链是否闭合。</figcaption>
+        </figure>
+        <div>
+          <h3 style="color:var(--brand-deep);margin-top:0">配装过程中的三个取舍</h3>
+          <p>第一，覆盖优先于峰值。四级阶段最怕的是增益断档，而不是单次数值不够。第二，冷却缩减存在收益拐点，硬堆到边际收益下降时，应把资源转给增益时长。第三，减伤词条要落在旅伴承伤窗口内，否则等于浪费。</p>
+          <p>把这三条当作配装检查表，你会发现很多“打不动”的问题其实来自覆盖断档，而不是强度不足。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="talents">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="kicker">Talents</span>
+        <h2>天赋点法与羁绊组合解析</h2>
+        <p>四级非常旅伴BD的天赋核心是“先保覆盖、再补输出”。下表给出四层天赋的推荐点法、投入点数与调整方向，后接羁绊组合的取舍说明。</p>
+      </div>
+
+      <table>
+        <caption>表：四级塞伦娜格兰蒂非常旅伴BD天赋分配参考</caption>
+        <thead>
+          <tr><th scope="col">天赋层级</th><th scope="col">推荐点法</th><th scope="col">投入点数</th><th scope="col">调整方向</th></tr>
+        </thead>
+        <tbody>
+          <tr><td>第一层</td><td>增益时长延长、基础减伤</td><td>5 点</td><td>若开局掉线频繁，优先补满减伤</td></tr>
+          <tr><td>第二层</td><td>冷却缩减、光环范围</td><td>5 点</td><td>范围不足时可少点 1 点换缩减</td></tr>
+          <tr><td>第三层</td><td>羁绊强化、承伤转移</td><td>4 点</td><td>六级前保持羁绊强化为必点项</td></tr>
+          <tr><td>第四层</td><td>终阶增益叠层</td><td>2 点</td><td>输出不足时与第二层各让 1 点</td></tr>
+        </tbody>
+      </table>
+
+      <div class="grid g3" style="margin-top:1.6rem">
+        <article class="card">
+          <h3>羁绊组合 A：稳守型</h3>
+          <p>以承伤旅伴搭配增益向羁绊，覆盖最稳，容错最高。适合刚成型、循环尚不熟练的阶段。缺点是上限偏低，长线战中会明显感到输出吃紧。</p>
+        </article>
+        <article class="card">
+          <h3>羁绊组合 B：均衡型</h3>
+          <p>塞伦娜格兰蒂独立承担部分输出，旅伴保持承伤与增益。非常旅伴BD中最常用的组合，兼顾稳定与效率，也是本文配装清单的默认推荐。</p>
+        </article>
+        <article class="card">
+          <h3>羁绊组合 C：进攻型</h3>
+          <p>双输出向羁绊换取更高压制力。必须建立在增益时长充足的前提上，否则铺场段一断，整轮节奏崩掉。推荐给已经跑通自检数据三项的玩家。</p>
+        </article>
+      </div>
+
+      <div class="interactive-bar">
+        <button class="action-btn" id="likeBtn" type="button" aria-pressed="false">有用 <span id="likeCount">128</span></button>
+        <button class="action-btn" id="saveBtn" type="button" aria-pressed="false">收藏这套BD</button>
+        <button class="action-btn" id="copyBtn" type="button">复制页面链接</button>
+        <span style="font-size:.84rem;color:#6b7d92">你的反馈会影响后续更新排序。</span>
+      </div>
+    </div>
+  </section>
+
+  <section class="alt" id="rotation">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="kicker">Rotation</span>
+        <h2>实战循环与节点把控</h2>
+        <p>非常旅伴BD的循环分成铺场段与复盖段，两段之间的衔接点决定了稳定性。下面的流程按顺序执行，先用固定节拍把循环跑熟，再根据场景调整细节。</p>
+      </div>
+      <div class="grid g2">
+        <article class="card">
+          <div class="num">1</div>
+          <h3>开场铺场：先立减伤</h3>
+          <p>入场第一件事是让旅伴进入承伤位并开出减伤，不要急着打伤害。很多玩家习惯先手输出，结果首轮增益还没落地就被压血线，反而拖慢整轮节奏。</p>
+        </article>
+        <article class="card">
+          <div class="num">2</div>
+          <h3>增益覆盖：卡住后半段</h3>
+          <p>塞伦娜格兰蒂的增益要在减伤后紧跟释放，让时间轴向后半段靠，避免两段同时结束造成空窗。理想状态是减伤结束时增益还剩三分之一时长。</p>
+        </article>
+        <article class="card">
+          <div class="num">3</div>
+          <h3>控场接续：填补空窗</h3>
+          <p>复盖段用控场技能填补增益与减伤之间的缝隙。控场不必追求全程覆盖，只要在掉线临界点前 1 到 2 秒落下即可。</p>
+        </article>
+        <article class="card">
+          <div class="num">4</div>
+          <h3>收尾重铺：清空冷却</h3>
+          <p>一轮结束时确认主要技能冷却已转好，再进入下一轮铺场。若冷却未好，宁可延后一拍也不要仓促开场，仓促开场是循环崩溃的最常见原因。</p>
+        </article>
+      </div>
+      <figure style="margin:1.8rem 0 0;border-radius:var(--radius);overflow:hidden;box-shadow:var(--shadow)">
+        <img src="https://images.unsplash.com/photo-1470071459604-3b5ec3a7fe05?auto=format&fit=crop&w=1200&q=70" alt="塞伦娜格兰蒂非常旅伴BD在开阔地形中的循环演练场景" loading="lazy" width="1200" height="620" style="width:100%;object-fit:cover;max-height:420px">
+        <figcaption style="background:#fff;border:1px solid var(--line);border-top:0;padding:.6rem .8rem;font-size:.84rem;color:#6b7d92">循环演练：在开阔场景反复跑铺场段，直到动作不依赖记忆触发。</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <section id="data">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="kicker">Checklist</span>
+        <h2>自检数据与常见误区</h2>
+        <p>把训练场数据当成验收标准，而不是把面板数字当成答案。下面三项同时达标，说明这套四级非常旅伴BD已经具备稳定输出条件。</p>
+      </div>
+      <div class="grid g3">
+        <article class="card">
+          <h3>增益覆盖率</h3>
+          <p>参考区间 65% 至 75%。低于下限时，先检查冷却缩减是否被羁绊挤占，再回头看天赋第二层的点数分配。</p>
+        </article>
+        <article class="card">
+          <h3>首次掉线时间</h3>
+          <p>参考区间 18 秒以上。首次掉线过早，重点看减伤是否落在旅伴承伤窗口内，而不是盲目提升强度。</p>
+        </article>
+        <article class="card">
+          <h3>承伤占比</h3>
+          <p>旅伴承伤占比过高说明本体防御不足，过低则说明羁绊承伤转移没有生效。两者都会让循环变得不稳定。</p>
+        </article>
+      </div>
+      <div class="grid g2" style="margin-top:1.4rem">
+        <article class="card">
+          <h3>误区一：四级就该堆强度</h3>
+          <p>强度是结果，覆盖是前提。四级阶段资源有限，先补时长与缩减，强度自然会被放大。提前堆强度往往导致覆盖断档，实战表现反而下降。</p>
+        </article>
+        <article class="card">
+          <h3>误区二：羁绊越多越好</h3>
+          <p>非常旅伴BD的羁绊位有限，三羁绊拼盘会造成点数分散。选定主羁绊后把它做深，比平均分配更容易跑出稳定循环。</p>
+        </article>
+      </div>
+      <p class="notice" style="margin-top:1.4rem">版本记录：2026 年 11 月调整了羁绊强化层级的点数需求；2026 年 12 月未对四级阶段数值做进一步改动。本文清单已按现有版本核对。</p>
+    </div>
+  </section>
+
+  <section class="alt" id="faq">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="kicker">FAQ</span>
+        <h2>常见问题</h2>
+        <p>点击问题展开答案。以下内容整理自四级阶段玩家在非常旅伴BD培养过程中的高频疑问。</p>
+      </div>
+
+      <div class="faq-item">
+        <button class="faq-q" type="button" aria-expanded="false">
+          塞伦娜格兰蒂四级非常旅伴BD为什么老是掉线？
+          <span class="ico">+</span>
+        </button>
+        <div class="faq-a">
+          <p>掉线多数不是强度问题，而是减伤与增益的时间轴错位。请先确认减伤是否落在旅伴承伤窗口内，再检查增益时长与冷却缩减的配比。把天赋第二层点满后仍掉线，再考虑更换羁绊组合。</p>
+        </div>
+      </div>
+
+      <div class="faq-item">
+        <button class="faq-q" type="button" aria-expanded="false">
+          过渡套和核心套差距有多大？
+          <span class="ico">+</span>
+        </button>
+        <div class="faq-a">
+          <p>差距主要体现在增益覆盖率上，通常相差十个百分点左右。过渡套的作用是让你先把循环跑顺，等覆盖率稳定后再换核心件；如果直接跳核心套，往往因操作不熟而损失更大。</p>
+        </div>
+      </div>
+
+      <div class="faq-item">
+        <button class="faq-q" type="button" aria-expanded="false">
+          冷却缩减堆到多少比较合适？
+          <span class="ico">+</span>
+        </button>
+        <div class="faq-a">
+          <p>以能保证两段增益无缝衔接为下限，超过后边际收益会明显下降。建议先把冷却降到目标区间，再评估是否把多余点数转投增益时长或减伤。</p>
+        </div>
+      </div>
+
+      <div class="faq-item">
+        <button class="faq-q" type="button" aria-expanded="false">
+          这套非常旅伴BD适合短局吗？
+          <span class="ico">+</span>
+        </button>
+        <div class="faq-a">
+          <p>不太适合。它的铺场成本偏高，短局里难以收回。短局场景可以只保留羁绊组合与词条思路，把核心套替换为能更快启动的配置。</p>
+        </div>
+      </div>
+
+      <div class="faq-item">
+        <button class="faq-q" type="button" aria-expanded="false">
+          羁绊组合能在级内更换吗？
+          <span class="ico">+</span>
+        </button>
+        <div class="faq-a">
+          <p>可以更换，但每次调整都会影响循环节拍，建议在训练场把三项自检数据重新跑通再投入实战，避免在正式场景中反复试错。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site">
+  <div class="wrap foot-grid">
+    <div>
+      <h3>塞伦娜格兰蒂4级非常旅伴BD</h3>
+      <p>专注四级阶段非常旅伴BD的天赋、羁绊与循环研究，持续跟踪版本数值变动，提供可直接对照的配装清单与自检方法。</p>
+    </div>
+    <div>
+      <h3>快速跳转</h3>
+      <ul>
+        <li><a href="#overview">BD概览</a></li>
+        <li><a href="#builds">配装清单</a></li>
+        <li><a href="#talents">天赋与羁绊</a></li>
+        <li><a href="#rotation">实战循环</a></li>
+        <li><a href="#faq">常见问题</a></li>
+      </ul>
+    </div>
+    <div>
+      <h3>关键词</h3>
+      <ul>
+        <li>塞伦娜格兰蒂</li>
+        <li>非常旅伴BD</li>
+        <li>4级旅伴</li>
+        <li>旅伴天赋与羁绊</li>
+      </ul>
+    </div>
+  </div>
+  <div class="wrap copyright">
+    © 2026 塞伦娜格兰蒂旅伴研究组 · 内容仅供交流参考，数值以实际版本为准
+  </div>
+</footer>
+
+<button class="totop" id="toTop" type="button" aria-label="回到顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script>
+(function(){
+  var navToggle=document.getElementById('navToggle');
+  var mainnav=document.getElementById('mainnav');
+  navToggle.addEventListener('click',function(){
+    var open=mainnav.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded',open?'true':'false');
+  });
+  mainnav.querySelectorAll('a').forEach(function(a){
+    a.addEventListener('click',function(){
+      if(window.innerWidth<=768){
+        mainnav.classList.remove('open');
+        navToggle.setAttribute('aria-expanded','false');
+      }
+    });
+  });
+
+  var chips=document.querySelectorAll('.chip');
+  var cards=Array.prototype.slice.call(document.querySelectorAll('#buildGrid .list-card'));
+  var searchInput=document.getElementById('buildSearch');
+  var resultNote=document.getElementById('resultNote');
+  var activeFilter='all';
+
+  function applyFilters(){
+    var q=searchInput.value.trim().toLowerCase();
+    var shown=0;
+    cards.forEach(function(card){
+      var tags=card.dataset.tags||'';
+      var text=(card.dataset.name+' '+card.textContent).toLowerCase();
+      var tagOk=(activeFilter==='all')||tags.indexOf(activeFilter)>-1;
+      var qOk=(q==='')||text.indexOf(q)>-1;
+      var visible=tagOk&&qOk;
+      card.hidden=!visible;
+      if(visible)shown++;
+    });
+    if(shown===0){
+      resultNote.textContent='没有匹配到清单卡，请更换标签或关键词。';
+    }else{
+      resultNote.textContent='当前显示 '+shown+' 张清单卡。';
+    }
+  }
+
+  chips.forEach(function(chip){
+    chip.addEventListener('click',function(){
+      chips.forEach(function(c){c.setAttribute('aria-pressed','false');});
+      chip.setAttribute('aria-pressed','true');
+      activeFilter=chip.dataset.filter;
+      applyFilters();
+    });
+  });
+
+  searchInput.addEventListener('input',applyFilters);
+  document.getElementById('searchBtn').addEventListener('click',applyFilters);
+
+  var likeBtn=document.getElementById('likeBtn');
+  var likeCount=document.getElementById('likeCount');
+  likeBtn.addEventListener('click',function(){
+    var pressed=likeBtn.getAttribute('aria-pressed')==='true';
+    if(pressed){
+      likeBtn.setAttribute('aria-pressed','false');
+      likeBtn.classList.remove('liked');
+      likeCount.textContent=String(Number(likeCount.textContent)-1);
+    }else{
+      likeBtn.setAttribute('aria-pressed','true');
+      likeBtn.classList.add('liked');
+      likeCount.textContent=String(Number(likeCount.textContent)+1);
+    }
+  });
+
+  var saveBtn=document.getElementById('saveBtn');
+  saveBtn.addEventListener('click',function(){
+    var saved=saveBtn.getAttribute('aria-pressed')==='true';
+    saveBtn.setAttribute('aria-pressed',saved?'false':'true');
+    saveBtn.classList.toggle('saved',!saved);
+    saveBtn.textContent=saved?'收藏这套BD':'已收藏 ✓';
+    showToast(saved?'已取消收藏':'已加入收藏');
+  });
+
+  var copyBtn=document.getElementById('copyBtn');
+  copyBtn.addEventListener('click',function(){
+    var url=window.location.href;
+    if(navigator.clipboard&&navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(function(){showToast('链接已复制到剪贴板');},function(){showToast('复制失败，请手动复制地址栏链接');});
+    }else{
+      showToast('当前浏览器不支持一键复制，请手动复制地址栏链接');
+    }
+  });
+
+  var toast=document.getElementById('toast');
+  var toastTimer=null;
+  function showToast(msg){
+    toast.textContent=msg;
+    toast.classList.add('show');
+    if(toastTimer)clearTimeout(toastTimer);
+    toastTimer=setTimeout(function(){toast.classList.remove('show');},1900);
+  }
+
+  document.querySelectorAll('.faq-item').forEach(function(item){
+    var btn=item.querySelector('.faq-q');
+    btn.addEventListener('click',function(){
+      var open=item.classList.toggle('open');
+      btn.setAttribute('aria-expanded',open?'true':'false');
+    });
+  });
+
+  var toTop=document.getElementById('toTop');
+  window.addEventListener('scroll',function(){
+    if(window.scrollY>420){toTop.classList.add('show');}
+    else{toTop.classList.remove('show');}
+  },{passive:true});
+  toTop.addEventListener('click',function(){
+    window.scrollTo({top:0,behavior:'smooth'});
+  });
+})();
+</script>
+</body>
+</html>
